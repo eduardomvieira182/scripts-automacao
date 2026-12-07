@@ -1,2 +1,3 @@
 #!/bin/bash
-echo "Olá, $USER! Hoje é $(date +%d/%m/%Y)"
+NOME="${1:-labubu}"
+echo "Olá, $NOME! Hoje é $(date +%d/%m/%Y)"
