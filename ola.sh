@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "Olá, $USER! Hoje é $(date +%07/%12/%2026)"∏
+echo "Olá, $USER! Hoje é $(date +%d/%m/%Y)"
